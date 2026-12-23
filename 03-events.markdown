@@ -6,21 +6,20 @@ permalink: /events/
 
 # Next Events
 
-* _TBD November -_ **Developing data, evidence and digital strategies**
-* _TBD November -_ **Informal NABES chat and peer support**
-
-* _TBD December -_ **Book club**
-* _TBD December -_ **Informal NABES chat and peer support**
-
-* _TBD January 2027 -_ **Roundtable**
-* _TBD January 2027 -_ **Informal NABES chat and peer support**
+* _13 January 2027 1030 -_ **Roundtable**
+* _25 January 2027 1330 -_ **Informal NABES chat and peer support**
 
 
 ## Past Events  
 
 ### 2026
+* _December -_  **Book club**
+* _December -_  **Informal NABES chat and peer support - Dec**
 
-* _October -_  **Reading Group - Hybrid AI process modelling**
+* _November -_  **[Developing data, evidence and digital strategies](https://uk-nabes.github.io/news/2026/11/19/Workshop-2026-November.html)**
+* _November -_  **Informal NABES chat and peer support - Nov**
+
+* _October -_  **[Reading Group - Hybrid AI process modelling](https://uk-nabes.github.io/news/2026/10/26/Workshop-2026-October.html)**
 * _October -_  **Informal NABES chat and peer support - Oct**
 
 * _September -_  **[Events Highlights](https://uk-nabes.github.io/news/2026/09/30/Workshop-2026-September.html)**
